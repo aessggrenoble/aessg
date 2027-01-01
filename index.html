@@ -68,6 +68,10 @@ header nav a[aria-current="page"],header nav a:hover{background:var(--j)}
 .logo{text-shadow:none}
 main{padding-top:0}
 main section{background:color-mix(in srgb,var(--bg) 90%,transparent);border-radius:1rem;padding:1.5rem;margin-bottom:1.5rem}
+#bureau h3{margin:2rem 0 1rem}
+#bureau .grille{grid-template-columns:repeat(auto-fill,minmax(7.5rem,1fr));gap:.75rem}
+#bureau .membre{padding:1rem .5rem}
+#bureau .photo,#bureau img.photo{width:5rem;height:5rem}
 </style>
 </head>
 <body>
@@ -106,12 +110,74 @@ main section{background:color-mix(in srgb,var(--bg) 90%,transparent);border-radi
 <section id="arrivee"><h2>Arriver à Grenoble</h2><p>Avant ou après votre arrivée, écrivez-nous pour vos questions sur le logement, l’inscription, le titre de séjour ou les transports. Un membre pourra vous orienter.</p>
 <p>Pour être accompagné, remplissez le formulaire de la rubrique « Nous rejoindre ».<br><br><a class="btn" href="#rejoindre">Remplir le formulaire</a></p></section>
 <!-- Le bureau : un bloc « membre » par personne -->
-<section id="bureau"><h2>Le bureau</h2><div class="grille">
+<section id="bureau"><h2>Le bureau</h2>
+<!-- Présidence -->
+<h3>Présidence</h3>
+<div class="grille">
 <div class="membre"><img class="photo" src="president.jpg" alt="Ndiaye Mouhamadou, président de l’AESSG"><p><strong>Ndiaye Mouhamadou</strong><br>Présidence</p></div>
-<div class="membre"><div class="photo">Photo</div><p><strong>Prénom Nom</strong><br>Vice-présidence</p></div>
-<div class="membre"><div class="photo">Photo</div><p><strong>Prénom Nom</strong><br>Secrétariat</p></div>
-<div class="membre"><div class="photo">Photo</div><p><strong>Prénom Nom</strong><br>Trésorerie</p></div>
-</div></section>
+</div>
+<!-- Secrétariat général -->
+<h3>Secrétariat général</h3>
+<div class="grille">
+<div class="membre"><div class="photo">Photo</div><p><strong>Prénom Nom</strong><br>Secrétaire générale</p></div>
+<div class="membre"><div class="photo">Photo</div><p><strong>Prénom Nom</strong><br>Secrétaire général adjoint</p></div>
+<div class="membre"><div class="photo">Photo</div><p><strong>Prénom Nom</strong><br>Secrétaire général adjoint</p></div>
+</div>
+<!-- Commission de la communication -->
+<h3>Commission de la communication</h3>
+<div class="grille">
+<div class="membre"><div class="photo">Photo</div><p><strong>Prénom Nom</strong><br>Présidente</p></div>
+<div class="membre"><div class="photo">Photo</div><p><strong>Prénom Nom</strong><br>Adjointe</p></div>
+<div class="membre"><div class="photo">Photo</div><p><strong>Prénom Nom</strong><br>Adjointe</p></div>
+</div>
+<!-- Trésorerie -->
+<h3>Trésorerie</h3>
+<div class="grille">
+<div class="membre"><div class="photo">Photo</div><p><strong>Prénom Nom</strong><br>Trésorier</p></div>
+<div class="membre"><div class="photo">Photo</div><p><strong>Prénom Nom</strong><br>Trésorière adjointe</p></div>
+</div>
+<!-- Commission sportive et culturelle -->
+<h3>Commission sportive et culturelle</h3>
+<div class="grille">
+<div class="membre"><div class="photo">Photo</div><p><strong>Prénom Nom</strong><br>Président</p></div>
+<div class="membre"><div class="photo">Photo</div><p><strong>Prénom Nom</strong><br>Adjoint</p></div>
+<div class="membre"><div class="photo">Photo</div><p><strong>Prénom Nom</strong><br>Adjoint</p></div>
+<div class="membre"><div class="photo">Photo</div><p><strong>Prénom Nom</strong><br>Adjoint</p></div>
+</div>
+<!-- Commission pédagogique -->
+<h3>Commission pédagogique</h3>
+<div class="grille">
+<div class="membre"><div class="photo">Photo</div><p><strong>Prénom Nom</strong><br>Présidente</p></div>
+<div class="membre"><div class="photo">Photo</div><p><strong>Prénom Nom</strong><br>Adjointe</p></div>
+<div class="membre"><div class="photo">Photo</div><p><strong>Prénom Nom</strong><br>Adjointe</p></div>
+</div>
+<!-- Commission sociale -->
+<h3>Commission sociale</h3>
+<div class="grille">
+<div class="membre"><div class="photo">Photo</div><p><strong>Prénom Nom</strong><br>Président</p></div>
+<div class="membre"><div class="photo">Photo</div><p><strong>Prénom Nom</strong><br>Adjointe</p></div>
+</div>
+<!-- Commission d’organisation -->
+<h3>Commission d’organisation</h3>
+<div class="grille">
+<div class="membre"><div class="photo">Photo</div><p><strong>Prénom Nom</strong><br>Président</p></div>
+<div class="membre"><div class="photo">Photo</div><p><strong>Prénom Nom</strong><br>Adjoint</p></div>
+<div class="membre"><div class="photo">Photo</div><p><strong>Prénom Nom</strong><br>Adjoint</p></div>
+<div class="membre"><div class="photo">Photo</div><p><strong>Prénom Nom</strong><br>Adjoint</p></div>
+</div>
+<!-- Coordination -->
+<h3>Coordination</h3>
+<div class="grille">
+<div class="membre"><div class="photo">Photo</div><p><strong>Prénom Nom</strong><br>Coordinateur</p></div>
+</div>
+<!-- Commission féminine -->
+<h3>Commission féminine</h3>
+<div class="grille">
+<div class="membre"><div class="photo">Photo</div><p><strong>Prénom Nom</strong><br>Présidente</p></div>
+<div class="membre"><div class="photo">Photo</div><p><strong>Prénom Nom</strong><br>Adjointe</p></div>
+<div class="membre"><div class="photo">Photo</div><p><strong>Prénom Nom</strong><br>Adjointe</p></div>
+</div>
+</section>
 <!-- Événements passés -->
 <section id="evenements"><h2>Événements passés</h2><p><strong>Titre de l’événement</strong> · date et lieu à compléter<br>Quelques lignes sur ce qui s’est passé.</p></section>
 <!-- Actualités -->
