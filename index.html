@@ -146,5 +146,15 @@ window.scrollTo(0,0);
 window.addEventListener('hashchange',afficher);afficher();
 })();
 </script>
+<script>
+// Vidéo : relance la lecture à chaque page et au premier toucher
+(function(){
+var v=document.querySelector('.bandeau');
+v.muted=true;
+function jouer(){var p=v.play();if(p)p.then(function(){v.controls=false}).catch(function(){v.controls=true});}
+['hashchange','pageshow','touchstart','click'].forEach(function(e){window.addEventListener(e,jouer,{passive:true})});
+jouer();
+})();
+</script>
 </body>
 </html>
