@@ -59,6 +59,15 @@ header{padding-bottom:0}
 .onglet header{padding-bottom:0}
 .bandeau{display:block;width:100%;max-width:62rem;height:auto;aspect-ratio:960/576;margin:1rem auto 0;border-radius:1rem}
 header,.onglet header{padding-bottom:1.5rem}
+/* Vidéo en fond de toutes les pages, contenu par-dessus */
+.bandeau{position:fixed;inset:0;width:100%;height:100%;max-width:none;margin:0;border-radius:0;aspect-ratio:auto;object-fit:cover;object-position:75% center;z-index:-2}
+body::after{content:"";position:fixed;inset:0;background:#0f1f4573;z-index:-1;pointer-events:none}
+header,.onglet header{background:transparent;text-shadow:0 1px 8px #000c}
+header nav a{background:#0f1f45cc;text-shadow:none}
+header nav a[aria-current="page"],header nav a:hover{background:var(--j)}
+.logo{text-shadow:none}
+main{padding-top:0}
+main section{background:color-mix(in srgb,var(--bg) 90%,transparent);border-radius:1rem;padding:1.5rem;margin-bottom:1.5rem}
 </style>
 </head>
 <body>
