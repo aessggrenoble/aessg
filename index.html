@@ -51,7 +51,7 @@ form{display:grid;gap:1rem;max-width:32rem;background:var(--card);border-radius:
 label{display:grid;gap:.3rem}
 input,select,textarea{font:inherit;width:100%;padding:.6rem;border:1px solid #8a93a8;border-radius:.5rem;background:var(--bg);color:var(--ink)}
 button.btn{border:0;font:inherit;font-weight:800;cursor:pointer}
-img.photo{display:block;width:8rem;object-fit:cover}
+img.photo{display:block;height:8rem;width:8rem;object-fit:cover}
 header{position:relative;background:radial-gradient(circle at 85% 20%,#00713d88,transparent 40%),radial-gradient(circle at 10% 80%,#c8352e55,transparent 35%),var(--nuit)}
 h2::before{content:"★ ";color:var(--j);font-size:.7em}
 main section:not([hidden]){animation:entree .6s ease both}
@@ -95,7 +95,7 @@ header{padding-bottom:0}
 <main>
 <!-- Mot du président (affiché sur l’accueil) -->
 <section id="mot"><h2>Mot du président</h2><blockquote style="margin:0;background:var(--card);border-left:.5rem solid var(--j);border-radius:1rem;padding:1.5rem">
-<div class="photo">Photo</div>
+<img class="photo" src="president.jpg" alt="Ndiaye Mouhamadou, président de l’AESSG">
 <p>Chers camarades, chers amis,</p>
 <p>Bienvenue sur le site de l’AESSG. Arriver dans une nouvelle ville, loin de sa famille, n’est pas toujours facile. Notre association est là pour que personne n’avance seul, dans les études, les stages comme dans la vie quotidienne.</p>
 <p>Que vous veniez d’arriver ou que vous soyez à Grenoble depuis des années, vous avez votre place parmi nous. Venez partager, proposer et faire vivre la teranga.</p>
@@ -115,7 +115,7 @@ header{padding-bottom:0}
 <p>Pour être accompagné, remplissez le formulaire de la rubrique « Nous rejoindre ».<br><br><a class="btn" href="#rejoindre">Remplir le formulaire</a></p></section>
 <!-- Le bureau : un bloc « membre » par personne -->
 <section id="bureau"><h2>Le bureau</h2><div class="grille">
-<div class="membre"><div class="photo">Photo</div><p><strong>Ndiaye Mouhamadou</strong><br>Présidence</p></div>
+<div class="membre"><img class="photo" src="president.jpg" alt="Ndiaye Mouhamadou, président de l’AESSG"><p><strong>Ndiaye Mouhamadou</strong><br>Présidence</p></div>
 <div class="membre"><div class="photo">Photo</div><p><strong>Prénom Nom</strong><br>Vice-présidence</p></div>
 <div class="membre"><div class="photo">Photo</div><p><strong>Prénom Nom</strong><br>Secrétariat</p></div>
 <div class="membre"><div class="photo">Photo</div><p><strong>Prénom Nom</strong><br>Trésorerie</p></div>
