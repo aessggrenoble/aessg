@@ -61,20 +61,16 @@ li:hover,.membre:hover{transform:translateY(-.3rem)}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 header{padding-bottom:0}
 .onglet header{padding-bottom:0}
-.paysage{display:block;width:100%;max-width:42rem;margin:1rem 0 0 auto}
-.bulles{animation:monter 7s ease-in-out infinite alternate}
-@keyframes monter{to{transform:translate(100px,-30px)}}
-.vue{display:block;width:100%;max-width:62rem;margin:1.5rem auto 0;border-radius:1rem 1rem 0 0}
-.paysage{display:none}
-.onglet .paysage{display:block}
-.onglet .vue{display:none}
-#hero::before{content:"";display:block;aspect-ratio:1200/680;margin-top:1rem;border-radius:1rem;background:url(grenoble.jpg) center/contain no-repeat}
+.onglet .onglet .bandeau{display:block;width:100%;max-width:62rem;height:auto;aspect-ratio:960/576;margin:1rem auto 0;border-radius:1rem}
+header,.onglet header{padding-bottom:1.5rem}
 </style>
 </head>
 <body>
 <!-- EN-TÊTE : menu, photo, logo et nom de l’association. -->
 <header>
 <nav><a href="#accueil">Accueil</a><a href="#nous">Qui sommes-nous</a><a href="#actions">Nos actions</a><a href="#arrivee">Arriver à Grenoble</a><a href="#bureau">Le bureau</a><a href="#evenements">Événements passés</a><a href="#actualites">Actualités</a><a href="#agenda">Agenda</a><a href="#opportunites">Opportunités</a><a href="#partenaires">Partenaires</a><a href="#rejoindre">Nous rejoindre</a><a href="#contacts">Contacts</a></nav>
+<!-- Vidéo de Grenoble, visible sur toutes les pages -->
+<video class="bandeau" src="grenoble.mp4" poster="apercu.jpg" autoplay muted loop playsinline aria-label="Le téléphérique de la Bastille à Grenoble"></video>
 <div id="hero">
 <img class="logo" src="logo.jpg" alt="Logo de l’AESSG : montagnes, drapeau du Sénégal et toque de diplômé">
 <h1>AESSG</h1>
@@ -82,14 +78,6 @@ header{padding-bottom:0}
 <p>Teranga : ici, chacun trouve un accueil, de l’entraide et des visages de chez nous.</p>
 <a class="btn" href="#rejoindre">Rejoindre l’association</a>
 </div>
-<svg class="paysage" viewBox="0 0 400 170" role="img" aria-label="Les montagnes de Grenoble et le téléphérique de la Bastille">
-<path d="M0 170V90L60 35l45 45 55-65 60 70 55-55 50 50 40-30 35 30v90Z" fill="#41598f"/>
-<path d="M160 15l-20 24 12-5 9 8 8-9 13 6ZM60 35l-16 15 10-3 8 7 7-7 9 4ZM275 30l-16 16 10-3 7 6 7-6 9 4Z" fill="#fff"/>
-<path d="M0 170v-25l90-15 90 15 70-30 55-42h45l50 40v57Z" fill="#00713d"/>
-<path d="M307 73V61h8v5h7v-5h8v5h7v-5h8v12Z" fill="#f7c325"/>
-<path d="M20 144L325 52.5" stroke="#fff8ea" stroke-width="1.5"/>
-<g class="bulles"><g transform="translate(95 122)"><path d="M0 0v7" stroke="#fff8ea" stroke-width="1.5"/><circle cy="15" r="9" fill="#bfe3f5" stroke="#fff8ea" stroke-width="2"/><path d="M-9 15h18" stroke="#c8352e" stroke-width="2"/></g><g transform="translate(116 115)"><path d="M0 0v7" stroke="#fff8ea" stroke-width="1.5"/><circle cy="15" r="9" fill="#bfe3f5" stroke="#fff8ea" stroke-width="2"/><path d="M-9 15h18" stroke="#c8352e" stroke-width="2"/></g><g transform="translate(137 109)"><path d="M0 0v7" stroke="#fff8ea" stroke-width="1.5"/><circle cy="15" r="9" fill="#bfe3f5" stroke="#fff8ea" stroke-width="2"/><path d="M-9 15h18" stroke="#c8352e" stroke-width="2"/></g><g transform="translate(158 103)"><path d="M0 0v7" stroke="#fff8ea" stroke-width="1.5"/><circle cy="15" r="9" fill="#bfe3f5" stroke="#fff8ea" stroke-width="2"/><path d="M-9 15h18" stroke="#c8352e" stroke-width="2"/></g><g transform="translate(179 96)"><path d="M0 0v7" stroke="#fff8ea" stroke-width="1.5"/><circle cy="15" r="9" fill="#bfe3f5" stroke="#fff8ea" stroke-width="2"/><path d="M-9 15h18" stroke="#c8352e" stroke-width="2"/></g></g>
-</svg>
 </header>
 <div class="pagne" aria-hidden="true"></div>
 <main>
